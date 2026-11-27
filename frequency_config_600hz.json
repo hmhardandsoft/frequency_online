@@ -1,0 +1,14 @@
+{
+  "task_m": 4,
+  "target_frequencies": [9.0, 10.0, 11.0, 12.0],
+  "initial_phases": [0.0, 0.0, 0.0, 0.0],
+  "refresh_rate": 600,
+  "fs": 2000,
+  "window_size": 200,
+  "decimation": 2,
+  "lda_time_stride": 1,
+  "training_blocks": 10,
+  "online_mode": "cued",
+  "online_stop_mode": "time",
+  "online_seconds": 120.0
+}
