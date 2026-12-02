@@ -8,6 +8,7 @@
   "decimation": 2,
   "lda_time_stride": 1,
   "training_blocks": 10,
+  "skip_seconds": 1.0,
   "online_mode": "cued",
   "online_stop_mode": "time",
   "online_seconds": 120.0

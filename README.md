@@ -135,7 +135,7 @@ Validation follows this sequence:
    compare coefficients/intercepts. Refitting runs one group/band at a time.
 5. Check publication status, test boundaries, prediction labels, ordering and
    lag. Independently integrate held published predictions against cues and
-   compare both full and switch-excluded-600ms metrics with `summary.json`.
+   compare both full and switch-excluded-1s metrics with `summary.json`.
 6. Export per-test switch curves, recovery events and time-weighted confusion
    tables. No fitting uses online test labels. Uncued runs skip cue-based
    performance metrics while retaining the computational checks.
